@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "jarvis-x"
 version = "0.1.0"
-description = "JARVIS X Foundation: local-first personal AI assistant"
+description = "Wajahat Ali's Personal AI Assistant — JARVIS X"
 requires-python = ">=3.10"
 dependencies = []
 

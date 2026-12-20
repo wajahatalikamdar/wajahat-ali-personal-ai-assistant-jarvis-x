@@ -5,7 +5,7 @@ from .brain import JarvisBrain
 
 def main():
     brain = JarvisBrain()
-    print("JARVIS X Foundation — type 'help' for commands; 'quit' to exit.")
+    print("Wajahat Ali's Personal AI Assistant — JARVIS X | type 'help' for commands; 'quit' to exit.")
     while True:
         try:
             text = input("You> ").strip()

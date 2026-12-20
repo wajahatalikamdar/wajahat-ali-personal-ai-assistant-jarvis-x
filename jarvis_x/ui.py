@@ -14,7 +14,7 @@ def main():
     brain = JarvisBrain()
     app = QApplication(sys.argv)
     window = QMainWindow()
-    window.setWindowTitle("JARVIS X Foundation")
+    window.setWindowTitle("Wajahat Ali's Personal AI Assistant — JARVIS X")
     window.resize(900, 650)
     output = QTextEdit(); output.setReadOnly(True)
     entry = QLineEdit(); entry.setPlaceholderText("Ask JARVIS X...")

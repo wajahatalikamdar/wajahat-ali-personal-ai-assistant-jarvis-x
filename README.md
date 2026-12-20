@@ -1,6 +1,6 @@
-# JARVIS X Foundation
+# Wajahat Ali's Personal AI Assistant — JARVIS X
 
-JARVIS X Foundation is the first working slice of the larger JARVIS X personal AI ecosystem. It has one central brain, shared SQLite memory, an optional Ollama adapter, safe allow-listed tools, diagnostics, a CLI, and an optional PySide6 desktop shell.
+Wajahat Ali's Personal AI Assistant — JARVIS X is a Tony Stark–inspired, local-first personal AI assistant. It has one central brain, shared SQLite memory, an optional Ollama adapter, safe allow-listed tools, diagnostics, a CLI, and an optional PySide6 desktop shell.
 
 This repository is a tested local-first release candidate. It is not the finished multi-device ecosystem: Android, public remote administration, unrestricted automation, and autonomous production self-modification are intentionally not included.
 
