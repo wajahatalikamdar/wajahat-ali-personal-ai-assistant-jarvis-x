@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-x"
+version = "0.1.0"
+description = "JARVIS X Foundation: local-first personal AI assistant"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+ui = ["PySide6>=6.6"]
+test = ["pytest>=8.0"]
+voice = ["faster-whisper>=1.1", "sounddevice>=0.5"]
+
+[project.scripts]
+jarvis-x = "jarvis_x.cli:main"
+jarvis-x-ui = "jarvis_x.ui:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
